@@ -2,6 +2,9 @@
 
 > **Make your Event Easy and Grand!**
 
+**Live Demo:** [https://eazeevent.onrender.com](https://eazeevent.onrender.com)  
+**Backend API:** [https://eazeevent-backend.onrender.com](https://eazeevent-backend.onrender.com) · [API Docs (`/docs`)](https://eazeevent-backend.onrender.com/docs)
+
 Eazeevent is a full-stack Event Management and Vendor Marketplace platform built with **FastAPI**, **SQLAlchemy**, and **Vanilla JavaScript**. It connects event hosts (customers) with verified service providers (vendors) and equips administrators with platform analytics, vendor verification, escrow management, and support tools—all enhanced by **Eazee AI**, a Gemini-powered event planning concierge.
 
 ---
